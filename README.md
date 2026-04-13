@@ -80,7 +80,7 @@ Allows the beneficiary to claim assets.
 ---
 
 ## 🔗 Deployed Smart Contract
-
+https://stellar.expert/explorer/testnet/contract/CDXM26WX4R7CPNW5LYIUB2AMSBWYJYL2FV7V7AEMEUJ7UXSHC275OU7N
 **Contract Address:**
 
 ```
